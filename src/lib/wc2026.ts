@@ -1,0 +1,137 @@
+export interface Match {
+  id: string;
+  homeTeam: string;
+  awayTeam: string;
+  group?: string;
+  stage: "Group" | "Round of 32" | "Round of 16" | "Quarterfinal" | "Semifinal" | "Final";
+  date: string;
+  venue: string;
+  result?: string;
+}
+
+export const WC2026_GROUPS: Record<string, string[]> = {
+  A: ["Mexico", "South Africa", "South Korea", "Czech Republic"],
+  B: ["Canada", "Bosnia Herzegovina", "Qatar", "Switzerland"],
+  C: ["Brazil", "Morocco", "Haiti", "Scotland"],
+  D: ["United States", "Paraguay", "Australia", "Turkey"],
+  E: ["Germany", "Curacao", "Ivory Coast", "Ecuador"],
+  F: ["Netherlands", "Japan", "Sweden", "Tunisia"],
+  G: ["Belgium", "Egypt", "Iran", "New Zealand"],
+  H: ["Spain", "Cape Verde", "Saudi Arabia", "Uruguay"],
+  I: ["France", "Senegal", "Norway", "Iraq"],
+  J: ["Argentina", "Algeria", "Jordan", "Austria"],
+  K: ["Portugal", "Colombia", "DR Congo", "Uzbekistan"],
+  L: ["England", "Croatia", "Ghana", "Panama"],
+};
+
+export const WC2026_MATCHES: Match[] = [
+  { id: "a1", homeTeam: "Mexico", awayTeam: "South Africa", group: "A", stage: "Group", date: "2026-06-11", venue: "Estadio Azteca, Mexico City", result: "2-0" },
+  { id: "a2", homeTeam: "South Korea", awayTeam: "Czech Republic", group: "A", stage: "Group", date: "2026-06-11", venue: "Estadio Akron, Guadalajara", result: "2-1" },
+  { id: "a3", homeTeam: "Mexico", awayTeam: "South Korea", group: "A", stage: "Group", date: "2026-06-15", venue: "Estadio BBVA, Monterrey" },
+  { id: "a4", homeTeam: "South Africa", awayTeam: "Czech Republic", group: "A", stage: "Group", date: "2026-06-15", venue: "Estadio Azteca, Mexico City" },
+  { id: "a5", homeTeam: "Czech Republic", awayTeam: "Mexico", group: "A", stage: "Group", date: "2026-06-25", venue: "Estadio Azteca, Mexico City" },
+  { id: "a6", homeTeam: "South Africa", awayTeam: "South Korea", group: "A", stage: "Group", date: "2026-06-25", venue: "Estadio BBVA, Monterrey" },
+  { id: "b1", homeTeam: "Canada", awayTeam: "Bosnia Herzegovina", group: "B", stage: "Group", date: "2026-06-12", venue: "BMO Field, Toronto", result: "1-1" },
+  { id: "b2", homeTeam: "Qatar", awayTeam: "Switzerland", group: "B", stage: "Group", date: "2026-06-13", venue: "Levi's Stadium, Santa Clara", result: "1-1" },
+  { id: "b3", homeTeam: "Canada", awayTeam: "Qatar", group: "B", stage: "Group", date: "2026-06-16", venue: "BMO Field, Toronto" },
+  { id: "b4", homeTeam: "Switzerland", awayTeam: "Bosnia Herzegovina", group: "B", stage: "Group", date: "2026-06-16", venue: "MetLife Stadium, New Jersey" },
+  { id: "b5", homeTeam: "Switzerland", awayTeam: "Canada", group: "B", stage: "Group", date: "2026-06-25", venue: "BC Place, Vancouver" },
+  { id: "b6", homeTeam: "Bosnia Herzegovina", awayTeam: "Qatar", group: "B", stage: "Group", date: "2026-06-25", venue: "Lumen Field, Seattle" },
+  { id: "c1", homeTeam: "Brazil", awayTeam: "Morocco", group: "C", stage: "Group", date: "2026-06-13", venue: "MetLife Stadium, New Jersey", result: "1-1" },
+  { id: "c2", homeTeam: "Scotland", awayTeam: "Haiti", group: "C", stage: "Group", date: "2026-06-13", venue: "Gillette Stadium, Boston", result: "1-0" },
+  { id: "c3", homeTeam: "Brazil", awayTeam: "Haiti", group: "C", stage: "Group", date: "2026-06-17", venue: "Hard Rock Stadium, Miami" },
+  { id: "c4", homeTeam: "Scotland", awayTeam: "Morocco", group: "C", stage: "Group", date: "2026-06-17", venue: "Lumen Field, Seattle" },
+  { id: "c5", homeTeam: "Scotland", awayTeam: "Brazil", group: "C", stage: "Group", date: "2026-06-25", venue: "Hard Rock Stadium, Miami" },
+  { id: "c6", homeTeam: "Morocco", awayTeam: "Haiti", group: "C", stage: "Group", date: "2026-06-25", venue: "Mercedes-Benz Stadium, Atlanta" },
+  { id: "d1", homeTeam: "United States", awayTeam: "Paraguay", group: "D", stage: "Group", date: "2026-06-12", venue: "SoFi Stadium, Los Angeles", result: "4-1" },
+  { id: "d2", homeTeam: "Australia", awayTeam: "Turkey", group: "D", stage: "Group", date: "2026-06-13", venue: "BC Place, Vancouver", result: "2-0" },
+  { id: "d3", homeTeam: "United States", awayTeam: "Australia", group: "D", stage: "Group", date: "2026-06-16", venue: "MetLife Stadium, New Jersey" },
+  { id: "d4", homeTeam: "Turkey", awayTeam: "Paraguay", group: "D", stage: "Group", date: "2026-06-16", venue: "AT&T Stadium, Arlington" },
+  { id: "d5", homeTeam: "Turkey", awayTeam: "United States", group: "D", stage: "Group", date: "2026-06-26", venue: "SoFi Stadium, Los Angeles" },
+  { id: "d6", homeTeam: "Paraguay", awayTeam: "Australia", group: "D", stage: "Group", date: "2026-06-26", venue: "Levi's Stadium, Santa Clara" },
+  { id: "e1", homeTeam: "Germany", awayTeam: "Curacao", group: "E", stage: "Group", date: "2026-06-14", venue: "Levi's Stadium, Santa Clara" },
+  { id: "e2", homeTeam: "Ivory Coast", awayTeam: "Ecuador", group: "E", stage: "Group", date: "2026-06-14", venue: "NRG Stadium, Houston" },
+  { id: "e3", homeTeam: "Germany", awayTeam: "Ivory Coast", group: "E", stage: "Group", date: "2026-06-18", venue: "AT&T Stadium, Arlington" },
+  { id: "e4", homeTeam: "Ecuador", awayTeam: "Curacao", group: "E", stage: "Group", date: "2026-06-18", venue: "State Farm Stadium, Phoenix" },
+  { id: "e5", homeTeam: "Ecuador", awayTeam: "Germany", group: "E", stage: "Group", date: "2026-06-26", venue: "MetLife Stadium, New Jersey" },
+  { id: "e6", homeTeam: "Curacao", awayTeam: "Ivory Coast", group: "E", stage: "Group", date: "2026-06-26", venue: "Lincoln Financial Field, Philadelphia" },
+  { id: "f1", homeTeam: "Netherlands", awayTeam: "Japan", group: "F", stage: "Group", date: "2026-06-14", venue: "SoFi Stadium, Los Angeles" },
+  { id: "f2", homeTeam: "Sweden", awayTeam: "Tunisia", group: "F", stage: "Group", date: "2026-06-14", venue: "GEHA Field at Arrowhead Stadium, Kansas City" },
+  { id: "f3", homeTeam: "Netherlands", awayTeam: "Tunisia", group: "F", stage: "Group", date: "2026-06-18", venue: "Gillette Stadium, Boston" },
+  { id: "f4", homeTeam: "Japan", awayTeam: "Sweden", group: "F", stage: "Group", date: "2026-06-18", venue: "Mercedes-Benz Stadium, Atlanta" },
+  { id: "f5", homeTeam: "Japan", awayTeam: "Sweden", group: "F", stage: "Group", date: "2026-06-26", venue: "AT&T Stadium, Arlington" },
+  { id: "f6", homeTeam: "Tunisia", awayTeam: "Netherlands", group: "F", stage: "Group", date: "2026-06-26", venue: "GEHA Field at Arrowhead Stadium, Kansas City" },
+  { id: "g1", homeTeam: "Belgium", awayTeam: "Egypt", group: "G", stage: "Group", date: "2026-06-15", venue: "Mercedes-Benz Stadium, Atlanta" },
+  { id: "g2", homeTeam: "Iran", awayTeam: "New Zealand", group: "G", stage: "Group", date: "2026-06-15", venue: "BC Place, Vancouver" },
+  { id: "g3", homeTeam: "Belgium", awayTeam: "New Zealand", group: "G", stage: "Group", date: "2026-06-19", venue: "NRG Stadium, Houston" },
+  { id: "g4", homeTeam: "Egypt", awayTeam: "Iran", group: "G", stage: "Group", date: "2026-06-19", venue: "Hard Rock Stadium, Miami" },
+  { id: "g5", homeTeam: "Egypt", awayTeam: "Iran", group: "G", stage: "Group", date: "2026-06-27", venue: "Lumen Field, Seattle" },
+  { id: "g6", homeTeam: "New Zealand", awayTeam: "Belgium", group: "G", stage: "Group", date: "2026-06-27", venue: "BC Place, Vancouver" },
+  { id: "h1", homeTeam: "Spain", awayTeam: "Cape Verde", group: "H", stage: "Group", date: "2026-06-15", venue: "Lumen Field, Seattle" },
+  { id: "h2", homeTeam: "Saudi Arabia", awayTeam: "Uruguay", group: "H", stage: "Group", date: "2026-06-15", venue: "GEHA Field at Arrowhead Stadium, Kansas City" },
+  { id: "h3", homeTeam: "Spain", awayTeam: "Uruguay", group: "H", stage: "Group", date: "2026-06-19", venue: "MetLife Stadium, New Jersey" },
+  { id: "h4", homeTeam: "Cape Verde", awayTeam: "Saudi Arabia", group: "H", stage: "Group", date: "2026-06-19", venue: "SoFi Stadium, Los Angeles" },
+  { id: "h5", homeTeam: "Cape Verde", awayTeam: "Saudi Arabia", group: "H", stage: "Group", date: "2026-06-27", venue: "NRG Stadium, Houston" },
+  { id: "h6", homeTeam: "Uruguay", awayTeam: "Spain", group: "H", stage: "Group", date: "2026-06-27", venue: "Estadio Akron, Guadalajara" },
+  { id: "i1", homeTeam: "France", awayTeam: "Senegal", group: "I", stage: "Group", date: "2026-06-16", venue: "Levi's Stadium, Santa Clara" },
+  { id: "i2", homeTeam: "Norway", awayTeam: "Iraq", group: "I", stage: "Group", date: "2026-06-16", venue: "NRG Stadium, Houston" },
+  { id: "i3", homeTeam: "France", awayTeam: "Iraq", group: "I", stage: "Group", date: "2026-06-23", venue: "Lincoln Financial Field, Philadelphia" },
+  { id: "i4", homeTeam: "Norway", awayTeam: "Senegal", group: "I", stage: "Group", date: "2026-06-23", venue: "MetLife Stadium, New Jersey" },
+  { id: "i5", homeTeam: "Norway", awayTeam: "France", group: "I", stage: "Group", date: "2026-06-27", venue: "Gillette Stadium, Boston" },
+  { id: "i6", homeTeam: "Senegal", awayTeam: "Iraq", group: "I", stage: "Group", date: "2026-06-27", venue: "BMO Field, Toronto" },
+  { id: "j1", homeTeam: "Argentina", awayTeam: "Algeria", group: "J", stage: "Group", date: "2026-06-16", venue: "Hard Rock Stadium, Miami" },
+  { id: "j2", homeTeam: "Austria", awayTeam: "Jordan", group: "J", stage: "Group", date: "2026-06-16", venue: "Lincoln Financial Field, Philadelphia" },
+  { id: "j3", homeTeam: "Argentina", awayTeam: "Austria", group: "J", stage: "Group", date: "2026-06-23", venue: "AT&T Stadium, Arlington" },
+  { id: "j4", homeTeam: "Jordan", awayTeam: "Algeria", group: "J", stage: "Group", date: "2026-06-23", venue: "Levi's Stadium, Santa Clara" },
+  { id: "j5", homeTeam: "Algeria", awayTeam: "Austria", group: "J", stage: "Group", date: "2026-06-28", venue: "GEHA Field at Arrowhead Stadium, Kansas City" },
+  { id: "j6", homeTeam: "Jordan", awayTeam: "Argentina", group: "J", stage: "Group", date: "2026-06-28", venue: "AT&T Stadium, Arlington" },
+  { id: "k1", homeTeam: "Portugal", awayTeam: "DR Congo", group: "K", stage: "Group", date: "2026-06-17", venue: "NRG Stadium, Houston" },
+  { id: "k2", homeTeam: "Colombia", awayTeam: "Uzbekistan", group: "K", stage: "Group", date: "2026-06-17", venue: "SoFi Stadium, Los Angeles" },
+  { id: "k3", homeTeam: "Portugal", awayTeam: "Uzbekistan", group: "K", stage: "Group", date: "2026-06-24", venue: "NRG Stadium, Houston" },
+  { id: "k4", homeTeam: "Colombia", awayTeam: "DR Congo", group: "K", stage: "Group", date: "2026-06-24", venue: "Estadio Akron, Guadalajara" },
+  { id: "k5", homeTeam: "Colombia", awayTeam: "Portugal", group: "K", stage: "Group", date: "2026-06-28", venue: "Hard Rock Stadium, Miami" },
+  { id: "k6", homeTeam: "DR Congo", awayTeam: "Uzbekistan", group: "K", stage: "Group", date: "2026-06-28", venue: "Mercedes-Benz Stadium, Atlanta" },
+  { id: "l1", homeTeam: "England", awayTeam: "Croatia", group: "L", stage: "Group", date: "2026-06-17", venue: "BMO Field, Toronto" },
+  { id: "l2", homeTeam: "Ghana", awayTeam: "Panama", group: "L", stage: "Group", date: "2026-06-17", venue: "Mercedes-Benz Stadium, Atlanta" },
+  { id: "l3", homeTeam: "England", awayTeam: "Ghana", group: "L", stage: "Group", date: "2026-06-24", venue: "Gillette Stadium, Boston" },
+  { id: "l4", homeTeam: "Panama", awayTeam: "Croatia", group: "L", stage: "Group", date: "2026-06-24", venue: "BMO Field, Toronto" },
+  { id: "l5", homeTeam: "Panama", awayTeam: "England", group: "L", stage: "Group", date: "2026-06-28", venue: "MetLife Stadium, New Jersey" },
+  { id: "l6", homeTeam: "Croatia", awayTeam: "Ghana", group: "L", stage: "Group", date: "2026-06-28", venue: "Lincoln Financial Field, Philadelphia" },
+  { id: "r32-1", homeTeam: "TBD", awayTeam: "TBD", stage: "Round of 32", date: "2026-07-01", venue: "SoFi Stadium, Los Angeles" },
+  { id: "r32-2", homeTeam: "TBD", awayTeam: "TBD", stage: "Round of 32", date: "2026-07-02", venue: "BMO Field, Toronto" },
+  { id: "r16-1", homeTeam: "TBD", awayTeam: "TBD", stage: "Round of 16", date: "2026-07-06", venue: "Lumen Field, Seattle" },
+  { id: "qf1", homeTeam: "TBD", awayTeam: "TBD", stage: "Quarterfinal", date: "2026-07-11", venue: "Hard Rock Stadium, Miami" },
+  { id: "sf1", homeTeam: "TBD", awayTeam: "TBD", stage: "Semifinal", date: "2026-07-14", venue: "Mercedes-Benz Stadium, Atlanta" },
+  { id: "sf2", homeTeam: "TBD", awayTeam: "TBD", stage: "Semifinal", date: "2026-07-15", venue: "AT&T Stadium, Arlington" },
+  { id: "final", homeTeam: "TBD", awayTeam: "TBD", stage: "Final", date: "2026-07-19", venue: "MetLife Stadium, New Jersey" },
+];
+
+export const KNOWN_RESULTS = [
+  { match: "Mexico vs South Africa", score: "2-0", date: "2026-06-11" },
+  { match: "South Korea vs Czech Republic", score: "2-1", date: "2026-06-11" },
+  { match: "Canada vs Bosnia Herzegovina", score: "1-1", date: "2026-06-12" },
+  { match: "United States vs Paraguay", score: "4-1", date: "2026-06-12" },
+  { match: "Qatar vs Switzerland", score: "1-1", date: "2026-06-13" },
+  { match: "Brazil vs Morocco", score: "1-1", date: "2026-06-13" },
+  { match: "Scotland vs Haiti", score: "1-0", date: "2026-06-13" },
+  { match: "Australia vs Turkey", score: "2-0", date: "2026-06-13" },
+];
+
+export const ALL_TEAMS = Array.from(
+  new Set(Object.values(WC2026_GROUPS).flat())
+).sort();
+
+export const DEBATE_TOPICS = [
+  "Cape Verde held Spain and Uruguay to draws. Is this the greatest group stage story of the 2026 World Cup?",
+  "Brazil only drew with Morocco in the opener. Is the golden generation finally past its peak?",
+  "Scotland beat Haiti but looked nervy. Can they realistically trouble Brazil on June 25?",
+  "United States 4-1 Paraguay. Are they the most dangerous host nation since France 98?",
+  "Norway have Haaland and face France in Group I. Can they finally deliver on the international stage?",
+  "Who actually wins Group H: Spain, Uruguay, or is Cape Verde about to complete the miracle?",
+  "Is the 48-team format creating too many dead rubbers or is it the best World Cup ever?",
+  "England vs Ghana is a must-win. What happens to their campaign if they only draw?",
+  "Argentina with Messi in what could be his final World Cup. Is the pressure a gift or a burden?",
+  "Mexico won 2-0 at home but looked unconvincing. Can they genuinely win this tournament?",
+  "Australia beat Turkey 2-0. Are they the dark horse nobody is talking about?",
+  "Germany have Ecuador and Ivory Coast still to face. Is this finally their redemption year?",
+];
